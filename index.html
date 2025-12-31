@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026 My Love ❤️</title>
+    <meta name="description" content="A romantic digital love letter to wish my special someone Happy New Year 2026">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Music Control -->
+    <div class="music-control" id="musicControl">
+        <button class="music-btn" id="musicBtn" aria-label="Toggle Music">
+            <span class="music-icon playing">🎵</span>
+            <span class="music-icon muted">🔇</span>
+        </button>
+    </div>
+
+    <!-- Navigation Dots -->
+    <nav class="page-nav" id="pageNav">
+        <button class="nav-dot active" data-page="landing" aria-label="Welcome"></button>
+        <button class="nav-dot" data-page="quotes" aria-label="Quotes"></button>
+        <button class="nav-dot" data-page="memories" aria-label="Memories"></button>
+        <button class="nav-dot" data-page="promises" aria-label="Promises"></button>
+        <button class="nav-dot" data-page="message" aria-label="Message"></button>
+        <button class="nav-dot" data-page="final" aria-label="Forever"></button>
+    </nav>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Sparkles -->
+    <div class="sparkles" id="sparkles"></div>
+
+    <!-- ==================== PAGE 1: LANDING ==================== -->
+    <section class="page active" id="page-landing">
+        <canvas class="fireworks-canvas" id="fireworksCanvas"></canvas>
+        <div class="page-content landing-content">
+            <div class="landing-text">
+                <p class="landing-subtitle fade-in">Welcome, My Love</p>
+                <h1 class="landing-title glow-text">
+                    <span class="title-line">Happy New Year</span>
+                    <span class="title-year golden-text">2026</span>
+                    <span class="title-line">My Love ❤️</span>
+                </h1>
+                <p class="landing-message typewriter" id="landingMessage">
+                    As this beautiful new year begins, I want you to know that every moment with you is a blessing.
+                    You are my heart, my soul, my everything...
+                </p>
+                <button class="romantic-btn pulse-glow" id="enterBtn">
+                    <span>Enter Our Love Story</span>
+                    <span class="btn-hearts">💕</span>
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- ==================== PAGE 2: QUOTES ==================== -->
+    <section class="page" id="page-quotes">
+        <div class="rose-petals" id="rosePetals"></div>
+        <div class="page-content quotes-content">
+            <h2 class="page-title">
+                <span class="title-icon">💌</span>
+                Words From My Heart
+            </h2>
+            <div class="quotes-container">
+                <div class="quote-card active" data-quote="1">
+                    <div class="quote-marks">"</div>
+                    <p class="quote-text">In all the world, there is no heart for me like yours. In all the world, there
+                        is no love for you like mine.</p>
+                    <p class="quote-author">— My Heart to Yours</p>
+                </div>
+                <div class="quote-card" data-quote="2">
+                    <div class="quote-marks">"</div>
+                    <p class="quote-text">I saw that you were perfect, and so I loved you. Then I saw that you were not
+                        perfect, and I loved you even more.</p>
+                    <p class="quote-author">— Forever Yours</p>
+                </div>
+                <div class="quote-card" data-quote="3">
+                    <div class="quote-marks">"</div>
+                    <p class="quote-text">You are my today and all of my tomorrows. Every love story is beautiful, but
+                        ours is my favorite.</p>
+                    <p class="quote-author">— My Soulmate</p>
+                </div>
+                <div class="quote-card" data-quote="4">
+                    <div class="quote-marks">"</div>
+                    <p class="quote-text">I love you not only for what you are, but for what I am when I am with you.
+                        You make me better.</p>
+                    <p class="quote-author">— Eternally Yours</p>
+                </div>
+                <div class="quote-card" data-quote="5">
+                    <div class="quote-marks">"</div>
+                    <p class="quote-text">Meeting you was fate, becoming your friend was a choice, but falling in love
+                        with you was beyond my control.</p>
+                    <p class="quote-author">— Destiny's Gift</p>
+                </div>
+            </div>
+            <div class="quote-dots">
+                <span class="quote-dot active" data-index="0"></span>
+                <span class="quote-dot" data-index="1"></span>
+                <span class="quote-dot" data-index="2"></span>
+                <span class="quote-dot" data-index="3"></span>
+                <span class="quote-dot" data-index="4"></span>
+            </div>
+            <button class="nav-btn next-page" data-target="memories">
+                Continue Our Journey →
+            </button>
+        </div>
+    </section>
+
+    <!-- ==================== PAGE 3: MEMORIES ==================== -->
+    <section class="page" id="page-memories">
+        <div class="page-content memories-content">
+            <h2 class="page-title">
+                <span class="title-icon">🌸</span>
+                Our Journey Together
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-heart">💕</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">When We First Met</h3>
+                        <p class="timeline-text">The moment I saw you, I knew my life was about to change forever. Your
+                            smile lit up my entire world, and I knew you were the one I had been waiting for.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-heart">💖</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Our First Date</h3>
+                        <p class="timeline-text">Remember how nervous we both were? Yet everything felt so natural, so
+                            right. Hours passed like minutes when I was with you, and I never wanted that day to end.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-heart">💗</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Falling Deeper in Love</h3>
+                        <p class="timeline-text">Every day with you has been a new adventure. Your laughter, your
+                            kindness, your beautiful soul — I fall more in love with you with every passing moment.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-heart">💝</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Through Every Storm</h3>
+                        <p class="timeline-text">We've faced challenges together, and each one has only made our love
+                            stronger. You are my anchor, my safe haven, my home.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-heart">💞</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Today & Forever</h3>
+                        <p class="timeline-text">And now, as we step into 2026 together, I know that the best is yet to
+                            come. Our love story is just beginning, my darling.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="nav-btn next-page" data-target="promises">
+                See My Promises →
+            </button>
+        </div>
+    </section>
+
+    <!-- ==================== PAGE 4: PROMISES ==================== -->
+    <section class="page" id="page-promises">
+        <div class="page-content promises-content">
+            <h2 class="page-title">
+                <span class="title-icon">🤞</span>
+                My Promises for 2026
+            </h2>
+            <div class="promises-grid">
+                <div class="promise-card" data-delay="0">
+                    <div class="promise-icon">💕</div>
+                    <h3 class="promise-title">To Love You More</h3>
+                    <p class="promise-text">Every single day, I promise to love you more than the day before. My love
+                        for you will only grow stronger.</p>
+                    <div class="promise-hearts"></div>
+                </div>
+                <div class="promise-card" data-delay="200">
+                    <div class="promise-icon">🌟</div>
+                    <h3 class="promise-title">To Be Your Strength</h3>
+                    <p class="promise-text">When you feel weak, I'll be your strength. When you feel lost, I'll be your
+                        guide. I'll always be there for you.</p>
+                    <div class="promise-hearts"></div>
+                </div>
+                <div class="promise-card" data-delay="400">
+                    <div class="promise-icon">😊</div>
+                    <h3 class="promise-title">To Make You Smile</h3>
+                    <p class="promise-text">Your happiness is my priority. I promise to do everything I can to see that
+                        beautiful smile on your face every day.</p>
+                    <div class="promise-hearts"></div>
+                </div>
+                <div class="promise-card" data-delay="600">
+                    <div class="promise-icon">🎯</div>
+                    <h3 class="promise-title">To Support Your Dreams</h3>
+                    <p class="promise-text">Your dreams are my dreams. I'll stand by you, cheer for you, and help you
+                        achieve everything your heart desires.</p>
+                    <div class="promise-hearts"></div>
+                </div>
+                <div class="promise-card" data-delay="800">
+                    <div class="promise-icon">🏠</div>
+                    <h3 class="promise-title">To Build Our Future</h3>
+                    <p class="promise-text">Together, we'll build a beautiful future. A home filled with love, laughter,
+                        and endless memories.</p>
+                    <div class="promise-hearts"></div>
+                </div>
+                <div class="promise-card" data-delay="1000">
+                    <div class="promise-icon">♾️</div>
+                    <h3 class="promise-title">To Stay Forever</h3>
+                    <p class="promise-text">Through every season of life, through every up and down, I promise to stay.
+                        You and me, forever.</p>
+                    <div class="promise-hearts"></div>
+                </div>
+            </div>
+            <button class="nav-btn next-page" data-target="message">
+                Read My Special Message →
+            </button>
+        </div>
+    </section>
+
+    <!-- ==================== PAGE 5: SPECIAL MESSAGE ==================== -->
+    <section class="page" id="page-message">
+        <div class="page-content message-content">
+            <h2 class="page-title">
+                <span class="title-icon">💖</span>
+                Only for You
+            </h2>
+            <div class="love-letter">
+                <div class="letter-header">
+                    <span class="letter-date">December 31, 2025</span>
+                    <span class="letter-greeting">My Dearest Love,</span>
+                </div>
+                <div class="letter-body">
+                    <p class="letter-paragraph fade-up">
+                        As I sit here writing this to you, my heart is overflowing with emotions that words can barely
+                        capture. This past year has been the most beautiful journey of my life, and it's all because of
+                        you.
+                    </p>
+                    <p class="letter-paragraph fade-up">
+                        You walked into my life and turned my ordinary world into something magical. Your love has been
+                        my greatest blessing, your smile my daily sunshine, and your presence my constant source of
+                        strength and happiness.
+                    </p>
+                    <p class="letter-paragraph fade-up">
+                        I want you to know that I am grateful for every moment we've shared — the laughter, the
+                        late-night conversations, the silly jokes, and even the quiet moments when just being near you
+                        feels like home.
+                    </p>
+                    <p class="letter-paragraph fade-up">
+                        As we step into 2026 together, I want to promise you a year filled with unconditional love,
+                        unwavering support, endless adventures, and memories that we'll cherish for a lifetime.
+                    </p>
+                    <p class="letter-paragraph fade-up">
+                        You are not just my girlfriend, my partner, or my best friend — you are my entire universe.
+                        Every beat of my heart echoes your name, and every dream I have features you by my side.
+                    </p>
+                    <p class="letter-paragraph fade-up">
+                        Thank you for loving me, for choosing me, for being patient with me, and for making me believe
+                        in the magic of true love. You are the reason I believe in forever.
+                    </p>
+                    <p class="letter-signature">
+                        With all my love, today and always,<br>
+                        <span class="signature-heart">❤️</span> Forever Yours
+                    </p>
+                </div>
+            </div>
+            <button class="nav-btn next-page" data-target="final">
+                One Last Thing... →
+            </button>
+        </div>
+    </section>
+
+    <!-- ==================== PAGE 6: FINAL ==================== -->
+    <section class="page" id="page-final">
+        <canvas class="fireworks-canvas" id="finalFireworks"></canvas>
+        <div class="hearts-rain" id="heartsRain"></div>
+        <div class="page-content final-content">
+            <div class="final-message">
+                <h2 class="final-title glow-text">Forever & Always</h2>
+                <p class="final-text golden-text">
+                    "2026 is ours, and every year after that too."
+                </p>
+                <div class="infinity-symbol">♾️</div>
+                <p class="final-subtext">
+                    Every second, every minute, every hour, every day...<br>
+                    My heart belongs to you. Only you. Always you.
+                </p>
+                <button class="love-btn pulse-glow" id="loveBtn">
+                    <span class="love-btn-text">I Love You</span>
+                    <span class="love-btn-heart">❤️</span>
+                </button>
+            </div>
+        </div>
+        <div class="heart-explosion" id="heartExplosion"></div>
+    </section>
+
+    <!-- YouTube Music Embed - "Bahon Mein Chale Aao" by Lata Mangeshkar -->
+    <div id="musicEmbed" class="music-embed">
+        <div class="music-embed-header">
+            <span class="music-label">🎵 Now Playing</span>
+            <span class="music-song">Bahon Mein Chale Aao - Lata Mangeshkar</span>
+        </div>
+        <iframe id="youtubePlayer"
+            src="https://www.youtube.com/embed/N_MqfF0WBsU?autoplay=1&loop=1&playlist=N_MqfF0WBsU&controls=1"
+            width="100%" height="60" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen style="border-radius: 8px;">
+        </iframe>
+    </div>
+
+    <!-- Fallback Audio Element -->
+    <audio id="bgMusic" loop preload="auto">
+        <!-- Fallback if user wants to add local music file -->
+        <!-- <source src="audio/romantic-song.mp3" type="audio/mpeg"> -->
+    </audio>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
