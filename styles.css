@@ -987,46 +987,55 @@ h3 {
 }
 
 /* ---------- Responsive Design ---------- */
+/* ---------- Responsive Design ---------- */
 @media (max-width: 768px) {
+    :root {
+        --space-lg: 3rem;
+        --space-md: 1.5rem;
+        --space-sm: 0.8rem;
+    }
+
     .page-nav {
-        right: 10px;
+        right: 15px;
     }
 
     .nav-dot {
-        width: 10px;
-        height: 10px;
+        width: 15px;
+        /* Larger touch target */
+        height: 15px;
     }
 
     .music-control {
-        top: 10px;
-        right: 10px;
+        top: 15px;
+        right: 15px;
     }
 
     .music-btn {
-        width: 40px;
-        height: 40px;
-        font-size: 1.2rem;
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
     }
 
     .page-content {
-        padding: var(--space-md) var(--space-sm);
+        padding: 5rem 1.5rem 8rem 1.5rem;
+        /* More bottom padding for music player */
     }
 
     .timeline {
-        padding-left: 40px;
+        padding-left: 45px;
     }
 
     .timeline::before {
-        left: 10px;
+        left: 15px;
     }
 
     .timeline-heart {
-        left: -35px;
-        font-size: 1.2rem;
+        left: -32px;
+        font-size: 1.3rem;
     }
 
     .promises-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     }
 
     .love-letter {
@@ -1035,38 +1044,141 @@ h3 {
 
     .letter-paragraph {
         text-align: left;
+        font-size: 1rem;
+    }
+
+    .music-embed {
+        width: calc(100% - 30px);
+        left: 15px;
+        right: 15px;
+        bottom: 15px;
+        padding: 8px;
     }
 }
 
 @media (max-width: 480px) {
+    :root {
+        --space-lg: 2.5rem;
+    }
+
     .page-title {
-        font-size: 1.8rem;
-    }
-
-    .romantic-btn,
-    .nav-btn {
-        padding: 0.8rem 1.5rem;
-        font-size: 0.9rem;
-    }
-
-    .quote-text {
-        font-size: 1.1rem;
-    }
-
-    .timeline-title {
-        font-size: 1.4rem;
-    }
-
-    .promise-title {
-        font-size: 1.4rem;
-    }
-
-    .letter-greeting {
         font-size: 2rem;
     }
 
+    .landing-subtitle {
+        font-size: 1.5rem;
+    }
+
+    .title-line {
+        font-size: 2.2rem;
+    }
+
+    .title-year {
+        font-size: 5.5rem;
+        /* Prevent overflow */
+    }
+
+    .landing-message {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .romantic-btn,
+    .nav-btn,
+    .love-btn {
+        padding: 0.8rem 1.8rem;
+        font-size: 1rem;
+        width: 100%;
+        /* Full width buttons on small screens */
+        justify-content: center;
+    }
+
+    .quote-text {
+        font-size: 1.2rem;
+        line-height: 1.6;
+    }
+
+    .timeline-title {
+        font-size: 1.5rem;
+    }
+
+    .promise-title {
+        font-size: 1.5rem;
+    }
+
+    .letter-greeting {
+        font-size: 1.8rem;
+    }
+
+    .letter-paragraph {
+        line-height: 1.8;
+    }
+
     .final-title {
-        font-size: 2.5rem;
+        font-size: 3rem;
+    }
+
+    .final-text {
+        font-size: 1.5rem;
+    }
+
+    /* Adjust page nav to be more accessible but less intrusive */
+    .page-nav {
+        right: 10px;
+        gap: 12px;
+    }
+
+    .nav-dot {
+        width: 12px;
+        height: 12px;
+        border-width: 1.5px;
+    }
+
+    /* Ensure music player doesn't cover content */
+    .music-embed {
+        bottom: 10px;
+        background: rgba(10, 22, 40, 0.95);
+        /* More opaque for readability */
+    }
+
+    /* Improve scroll indicator visibility */
+    .scroll-indicator {
+        bottom: 80px;
+        /* Move up to avoid music player overlap if initially visible */
+    }
+}
+
+/* Very small screens */
+@media (max-width: 360px) {
+    .title-year {
+        font-size: 4.5rem;
+    }
+
+    .title-line {
+        font-size: 1.8rem;
+    }
+
+    .music-song {
+        max-width: 200px;
+    }
+}
+
+/* Landscape mode on mobile */
+@media (max-height: 500px) and (orientation: landscape) {
+    .page-content {
+        padding-top: 6rem;
+        min-height: auto;
+        /* Allow scrolling freely */
+    }
+
+    .page {
+        overflow-y: scroll;
+        /* Ensure scrollability */
+    }
+
+    .landing-content {
+        height: auto;
+        padding-bottom: 4rem;
     }
 }
 
@@ -1127,15 +1239,6 @@ h3 {
 .music-embed.hidden {
     transform: translateY(150%);
     opacity: 0;
-}
-
-@media (max-width: 768px) {
-    .music-embed {
-        width: calc(100% - 40px);
-        left: 20px;
-        right: 20px;
-        bottom: 10px;
-    }
 }
 
 /* Smooth scrolling for page content */

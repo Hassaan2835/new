@@ -497,7 +497,6 @@ function animateLetterParagraphs() {
 // ==================== MUSIC CONTROL ====================
 
 let isMusicVisible = true;
-const bgMusic = document.getElementById('bgMusic');
 const musicEmbed = document.getElementById('musicEmbed');
 
 function initializeMusicControl() {
@@ -529,22 +528,15 @@ function toggleMusic() {
 }
 
 function playBackgroundMusic() {
-    // Music is handled by JioSaavn iframe embed
-    // This function kept for compatibility if local audio is used
-    if (bgMusic && bgMusic.src) {
-        bgMusic.volume = 0.5;
-        bgMusic.play().then(() => {
-            document.getElementById('musicBtn')?.classList.remove('muted');
-        }).catch(err => {
-            console.log('Music autoplay blocked. User interaction required.');
-        });
-    }
+    // Music is handled by YouTube iframe embed autoplay
+    // This function is kept for structural consistency
+    document.getElementById('musicBtn')?.classList.remove('muted');
 }
 
 function pauseBackgroundMusic() {
-    if (bgMusic) {
-        bgMusic.pause();
-    }
+    // Cannot programmatically pause YouTube iframe without API, 
+    // but hiding it often stops user focus or we assume user hits pause in iframe.
+    // For this simple implementation, we just hide the controls.
 }
 
 // ==================== LOVE BUTTON & HEART EXPLOSION ====================
